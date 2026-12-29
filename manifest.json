@@ -1,0 +1,10 @@
+{
+  "name": "Jimpitan Jiwa Manunggal",
+  "short_name": "Jimpitan",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4f7f4",
+  "theme_color": "#1b5e20",
+  "icons": []
+}
